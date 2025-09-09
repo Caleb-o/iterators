@@ -1,0 +1,12 @@
+name = "iterators"
+version = "1.0.0"
+description = "Lazy iterators in Gleam!"
+licences = ["MIT"]
+repository = { type = "github", user = "Caleb-o", repo = "iterators" }
+links = [{ title = "Github", href = "https://github.com/Caleb-o" }]
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"
